@@ -1,0 +1,27 @@
+
+@import "tailwindcss";
+
+:root {
+  font-family: "Inter", Arial, sans-serif;
+  color: #1f2937;
+  background-color: #f8fafc;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.location-picker-map,
+.location-picker-map .leaflet-container {
+  width: 100%;
+  height: 360px;
+}
+
+button {
+  cursor: pointer;
+}

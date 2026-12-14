@@ -1,0 +1,382 @@
+{
+  "users": [
+    {
+      "id": "u-farmer-1",
+      "name": "Kumar Sangakkara",
+      "email": "kumar@loadmate.lk",
+      "phone": "0771234567",
+      "location": "Welimada",
+      "role": "farmer",
+      "language": "Tamil",
+      "status": "Active"
+    },
+    {
+      "id": "u-farmer-2",
+      "name": "Ravi Chandran",
+      "email": "ravi@loadmate.lk",
+      "phone": "0712345678",
+      "location": "Badulla",
+      "role": "farmer",
+      "language": "Tamil",
+      "status": "Active"
+    },
+    {
+      "id": "u-farmer-3",
+      "name": "Amal Perera",
+      "email": "amal@loadmate.lk",
+      "phone": "0764567890",
+      "location": "Nuwara Eliya",
+      "role": "farmer",
+      "language": "Sinhala",
+      "status": "Active"
+    },
+    {
+      "id": "u-driver-1",
+      "name": "Nimal Silva",
+      "email": "nimal@loadmate.lk",
+      "phone": "0778899001",
+      "location": "Welimada",
+      "role": "driver",
+      "language": "Sinhala",
+      "status": "Active"
+    },
+    {
+      "id": "u-driver-2",
+      "name": "Suneth Jayasinghe",
+      "email": "suneth@loadmate.lk",
+      "phone": "0779900112",
+      "location": "Nuwara Eliya",
+      "role": "driver",
+      "language": "Sinhala",
+      "status": "Active"
+    },
+    {
+      "id": "u-driver-3",
+      "name": "Priyantha Bandara",
+      "email": "priyantha@loadmate.lk",
+      "phone": "0771122334",
+      "location": "Badulla",
+      "role": "driver",
+      "language": "Sinhala",
+      "status": "Active"
+    },
+    {
+      "id": "u-admin-1",
+      "name": "LoadMate Admin",
+      "email": "admin@loadmate.lk",
+      "phone": "0112345678",
+      "location": "Colombo",
+      "role": "admin",
+      "language": "English",
+      "status": "Active"
+    }
+  ],
+  "drivers": [
+    {
+      "id": "d-1",
+      "user_id": "u-driver-1",
+      "name": "Nimal Silva",
+      "phone": "0778899001",
+      "vehicle_number": "WP-1234",
+      "vehicle_type": "Mini Truck",
+      "max_capacity_kg": 1500,
+      "current_capacity_kg": 860,
+      "current_lat": 6.9271,
+      "current_lng": 80.7447,
+      "is_online": true,
+      "rating": 4.9,
+      "total_trips": 48,
+      "total_earnings_lkr": 328320,
+      "planned_route": {
+        "origin": "Welimada",
+        "destination": "Peliyagoda",
+        "max_detour_km": 30
+      }
+    },
+    {
+      "id": "d-2",
+      "user_id": "u-driver-2",
+      "name": "Suneth Jayasinghe",
+      "phone": "0779900112",
+      "vehicle_number": "CP-5678",
+      "vehicle_type": "Lorry",
+      "max_capacity_kg": 3500,
+      "current_capacity_kg": 3300,
+      "current_lat": 6.9497,
+      "current_lng": 80.7891,
+      "is_online": true,
+      "rating": 4.8,
+      "total_trips": 35,
+      "total_earnings_lkr": 340000,
+      "planned_route": {
+        "origin": "Nuwara Eliya",
+        "destination": "Colombo",
+        "max_detour_km": 35
+      }
+    },
+    {
+      "id": "d-3",
+      "user_id": "u-driver-3",
+      "name": "Priyantha Bandara",
+      "phone": "0771122334",
+      "vehicle_number": "SP-9012",
+      "vehicle_type": "Pickup Truck",
+      "max_capacity_kg": 2000,
+      "current_capacity_kg": 1700,
+      "current_lat": 6.9895,
+      "current_lng": 81.0557,
+      "is_online": true,
+      "rating": 4.7,
+      "total_trips": 29,
+      "total_earnings_lkr": 198000,
+      "planned_route": {
+        "origin": "Badulla",
+        "destination": "Kandy",
+        "max_detour_km": 25
+      }
+    }
+  ],
+  "orders": [
+    {
+      "id": "o-1795098296091",
+      "order_code": "LM9863",
+      "farmer_id": "u-farmer-1",
+      "assigned_driver_id": "d-1",
+      "cargo_type": "Cabbage",
+      "quantity": 6,
+      "unit": "Bags",
+      "weight_kg": 180,
+      "pickup_location": "Welimada",
+      "pickup_coords": [
+        6.9061,
+        80.9135
+      ],
+      "destination_location": "Peliyagoda",
+      "destination_coords": [
+        6.9602,
+        79.8978
+      ],
+      "deadline": "2026-11-20T18:00",
+      "status": "Accepted",
+      "distance_km": 150.4,
+      "detour_km": 0,
+      "price_lkr": 15200,
+      "notes": "",
+      "created_at": "2026-11-19T14:24:56.091Z"
+    },
+    {
+      "id": "o-1794991233407",
+      "order_code": "LM3590",
+      "farmer_id": "u-farmer-1",
+      "assigned_driver_id": "d-1",
+      "cargo_type": "Cabbage",
+      "quantity": 6,
+      "unit": "Bags",
+      "weight_kg": 180,
+      "pickup_location": "Welimada",
+      "pickup_coords": [
+        6.9061,
+        80.9135
+      ],
+      "destination_location": "Peliyagoda",
+      "destination_coords": [
+        6.9602,
+        79.8978
+      ],
+      "deadline": "2026-11-20T18:00",
+      "status": "Accepted",
+      "distance_km": 150.4,
+      "detour_km": 0,
+      "price_lkr": 15200,
+      "notes": "",
+      "created_at": "2026-11-18T08:40:33.407Z"
+    },
+    {
+      "id": "o-1794991061492",
+      "order_code": "LM5117",
+      "farmer_id": "u-farmer-1",
+      "assigned_driver_id": "d-1",
+      "cargo_type": "Cabbage",
+      "quantity": 6,
+      "unit": "Bags",
+      "weight_kg": 180,
+      "pickup_location": "Welimada",
+      "pickup_coords": [
+        6.9061,
+        80.9135
+      ],
+      "destination_location": "Peliyagoda",
+      "destination_coords": [
+        6.9602,
+        79.8978
+      ],
+      "deadline": "2026-11-20T18:00",
+      "status": "Accepted",
+      "distance_km": 150.4,
+      "detour_km": 0,
+      "price_lkr": 15200,
+      "notes": "",
+      "created_at": "2026-11-18T08:37:41.492Z"
+    },
+    {
+      "id": "o-1",
+      "order_code": "LM1024",
+      "farmer_id": "u-farmer-1",
+      "assigned_driver_id": "d-1",
+      "cargo_type": "Cabbage",
+      "quantity": 4,
+      "unit": "Bags",
+      "weight_kg": 100,
+      "pickup_location": "Welimada",
+      "pickup_coords": [
+        6.9061,
+        80.9135
+      ],
+      "destination_location": "Peliyagoda",
+      "destination_coords": [
+        6.9602,
+        79.8978
+      ],
+      "deadline": "Today 6:00 PM",
+      "status": "In Transit",
+      "distance_km": 142,
+      "detour_km": 8.2,
+      "price_lkr": 8500,
+      "created_at": "2026-11-18T05:29:35.445Z"
+    },
+    {
+      "id": "o-2",
+      "order_code": "LM1023",
+      "farmer_id": "u-farmer-2",
+      "assigned_driver_id": "d-2",
+      "cargo_type": "Carrot",
+      "quantity": 10,
+      "unit": "Bags",
+      "weight_kg": 200,
+      "pickup_location": "Nuwara Eliya",
+      "pickup_coords": [
+        6.9497,
+        80.7891
+      ],
+      "destination_location": "Colombo",
+      "destination_coords": [
+        6.9271,
+        79.8612
+      ],
+      "deadline": "Tomorrow 10:00 AM",
+      "status": "Matched",
+      "distance_km": 165,
+      "detour_km": 12,
+      "price_lkr": 11500,
+      "created_at": "2026-11-18T03:29:35.445Z"
+    },
+    {
+      "id": "o-3",
+      "order_code": "LM1022",
+      "farmer_id": "u-farmer-3",
+      "assigned_driver_id": "d-3",
+      "cargo_type": "Potato",
+      "quantity": 12,
+      "unit": "Bags",
+      "weight_kg": 300,
+      "pickup_location": "Badulla",
+      "pickup_coords": [
+        6.9895,
+        81.0557
+      ],
+      "destination_location": "Kandy",
+      "destination_coords": [
+        7.2906,
+        80.6337
+      ],
+      "deadline": "Yesterday",
+      "status": "Completed",
+      "distance_km": 112,
+      "detour_km": 4.5,
+      "price_lkr": 9200,
+      "created_at": "2026-11-17T08:29:35.445Z"
+    },
+    {
+      "id": "o-4",
+      "order_code": "LM1021",
+      "farmer_id": "u-farmer-1",
+      "assigned_driver_id": null,
+      "cargo_type": "Tomato",
+      "quantity": 8,
+      "unit": "Crates",
+      "weight_kg": 160,
+      "pickup_location": "Bandarawela",
+      "pickup_coords": [
+        6.8333,
+        80.9833
+      ],
+      "destination_location": "Peliyagoda",
+      "destination_coords": [
+        6.9602,
+        79.8978
+      ],
+      "deadline": "Today 9:00 PM",
+      "status": "Pending",
+      "distance_km": 152,
+      "detour_km": 0,
+      "price_lkr": 9800,
+      "created_at": "2026-11-18T06:29:35.445Z"
+    }
+  ],
+  "tracking_events": [
+    {
+      "order_id": "o-1",
+      "status": "Order Created",
+      "description": "Cargo request created by Farmer Kumar in Welimada.",
+      "timestamp": "2026-11-18T05:29:35.445Z"
+    },
+    {
+      "order_id": "o-1",
+      "status": "Driver Matched",
+      "description": "Driver Nimal Silva (WP-1234) confirmed the load.",
+      "timestamp": "2026-11-18T06:29:35.445Z"
+    },
+    {
+      "order_id": "o-1",
+      "status": "In Transit",
+      "description": "Produce loaded. Vehicle in transit near Hatton / Ginigathena road.",
+      "timestamp": "2026-11-18T07:59:35.445Z"
+    },
+    {
+      "order_id": "o-1794991061492",
+      "status": "Order Created",
+      "description": "Cargo order #LM5117 validated and ready for driver matching.",
+      "timestamp": "2026-11-18T08:37:41.492Z"
+    },
+    {
+      "order_id": "o-1794991061492",
+      "status": "Driver Matched",
+      "description": "Driver Nimal Silva (WP-1234) accepted the order.",
+      "timestamp": "2026-11-18T08:37:41.513Z"
+    },
+    {
+      "order_id": "o-1794991233407",
+      "status": "Order Created",
+      "description": "Cargo order #LM3590 validated and ready for driver matching.",
+      "timestamp": "2026-11-18T08:40:33.407Z"
+    },
+    {
+      "order_id": "o-1794991233407",
+      "status": "Driver Matched",
+      "description": "Driver Nimal Silva (WP-1234) accepted the order.",
+      "timestamp": "2026-11-18T08:40:33.426Z"
+    },
+    {
+      "order_id": "o-1795098296091",
+      "status": "Order Created",
+      "description": "Cargo order #LM9863 validated and ready for driver matching.",
+      "timestamp": "2026-11-19T14:24:56.091Z"
+    },
+    {
+      "order_id": "o-1795098296091",
+      "status": "Driver Matched",
+      "description": "Driver Nimal Silva (WP-1234) accepted the order.",
+      "timestamp": "2026-11-19T14:24:56.127Z"
+    }
+  ]
+}

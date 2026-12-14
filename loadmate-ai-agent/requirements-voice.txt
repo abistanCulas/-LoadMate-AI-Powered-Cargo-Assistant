@@ -1,0 +1,7 @@
+# Optional, local voice-processing dependencies for Apple Silicon.
+# MLX itself and the official mlx-whisper package support CPython 3.14 arm64.
+mlx-whisper==0.4.3
+
+# Bundled platform-specific FFmpeg executable; keeps voice setup independent
+# of Homebrew while allowing MLX Whisper to decode WAV, MP3, M4A, and more.
+imageio-ffmpeg==0.8.1
